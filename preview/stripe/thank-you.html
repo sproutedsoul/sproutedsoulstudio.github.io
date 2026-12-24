@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank you for your order — Sprouted Soul Studio</title>
+  <meta name="description" content="Your Sprouted Soul Studio download.">
+  <meta name="referrer" content="no-referrer">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/brand/mark-small.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/brand/mark-192.png">
+  <meta name="theme-color" content="#2F4A33">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .stripe-preview-banner { background:#3b2f2f; color:#fff; text-align:center; padding:.6rem 1rem; font-size:.95rem; }
+    .ty-wrap { max-width: 760px; margin: 0 auto; padding: 3rem 0 4rem; }
+    .ty-card { background: var(--paper-pure); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 2.5rem; }
+    .ty-mark { display:block; margin: 0 auto 1rem; }
+    .ty-card h1 { text-align:center; margin-bottom:.5rem; }
+    .ty-lead { text-align:center; font-size:1.15rem; color: var(--soft); margin-bottom: 1.75rem; }
+    .ty-order { background: var(--linen); border-radius: var(--radius-md); padding: 1rem 1.25rem; margin-bottom: 1.5rem; display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; justify-content:space-between; }
+    .ty-order strong { color: var(--forest-deep); }
+    .ty-downloads { border: 2px solid var(--leaf); border-radius: var(--radius-md); padding: 1.5rem; background: var(--mist); }
+    .ty-downloads h2 { font-size: 1.35rem; margin-bottom: .35rem; }
+    .ty-downloads ul { list-style:none; margin: 1rem 0 0; padding:0; display:grid; gap:.75rem; }
+    .ty-file { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; background: var(--paper-pure); border:1px solid var(--line); border-radius: var(--radius-sm); padding:.85rem 1rem; }
+    .ty-file-name { font-weight:700; word-break: break-word; }
+    .ty-file-meta { display:block; font-weight:400; font-size:.9rem; color: var(--soft); }
+    .ty-email-note { margin-top: 1.5rem; padding: 1rem 1.25rem; border-left: 4px solid var(--leaf); background: var(--paper); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+    .ty-sign { margin-top: 1.75rem; text-align:center; font-family: var(--font-display); font-size: 1.15rem; color: var(--forest-deep); }
+    .ty-help { margin-top: 1.25rem; text-align:center; font-size:.95rem; color: var(--soft); }
+    .ty-actions { display:flex; flex-wrap:wrap; gap:.75rem; justify-content:center; margin-top: 1.5rem; }
+    .ty-status { text-align:center; color: var(--soft); }
+    .ty-spinner { width: 34px; height: 34px; margin: 0 auto 1rem; border: 4px solid var(--linen); border-top-color: var(--forest); border-radius: 50%; animation: ty-spin 1s linear infinite; }
+    @keyframes ty-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .ty-spinner { animation: none; } }
+    @media (max-width: 600px) { .ty-card { padding: 1.5rem 1.1rem; } .ty-wrap { padding-top: 1.5rem; } .ty-file .btn { width: 100%; text-align:center; } }
+  </style>
+</head>
+<body id="top">
+  <div class="stripe-preview-banner" role="note"><strong>Local preview only, not published.</strong> Stripe <em>test-mode</em> orders only. No real payment is taken and no email is sent.</div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="Sprouted Soul Studio home">
+        <img class="brand-lockup" src="assets/brand/lockup.svg" alt="Sprouted Soul Studio" width="210" height="46">
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#pacing">Pacing</a></li>
+          <li><a href="index.html#wellness">Wellness</a></li>
+          <li><a href="index.html#kids-parties">Kids &amp; Parties</a></li>
+          <li><a href="index.html#free-diary">Free Diary</a></li>
+          <li><a href="index.html#founder-story">Story</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://www.etsy.com/shop/SproutedSoulStudio" target="_blank" rel="noopener noreferrer">Shop on Etsy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container ty-wrap">
+      <div class="ty-card" id="ty-card" aria-live="polite">
+
+        <!-- Checking -->
+        <section id="ty-loading">
+          <div class="ty-spinner" aria-hidden="true"></div>
+          <p class="ty-status">Checking your order with Stripe&hellip;</p>
+        </section>
+
+        <!-- Paid: downloads shown -->
+        <section id="ty-paid" hidden>
+          <img class="ty-mark" src="assets/brand/mark.svg" alt="" width="56" height="56">
+          <h1 id="ty-paid-heading">Thank you<span id="ty-first-name"></span>!</h1>
+          <p class="ty-lead">Your order is confirmed, and your download is ready below. I'm so glad these found their way to you.</p>
+
+          <div class="ty-order">
+            <span>Order: <strong id="ty-product"></strong></span>
+            <span>Paid: <strong id="ty-amount"></strong></span>
+          </div>
+
+          <div class="ty-downloads" id="ty-download-area">
+            <h2>Your download</h2>
+            <p>Tap a file to save it to your device. These are the same files you'd receive on Etsy.</p>
+            <ul id="ty-file-list"></ul>
+            <p class="ty-help" style="text-align:left;margin-top:1rem;">Tip: PDF files open best in Adobe Acrobat Reader or your device's Files app. On a phone or tablet, save the file first, then open it.</p>
+          </div>
+
+          <div class="ty-email-note">
+            <strong>We've also emailed your download link</strong> to <span id="ty-email">the email address you entered at checkout</span>. If it isn't in your inbox in a few minutes, please check your spam or promotions folder.
+          </div>
+
+          <p class="ty-sign">With care,<br>Shantel</p>
+          <p class="ty-help">Need help with your files? Email <a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a> and I'll help you.</p>
+          <div class="ty-actions"><a class="btn btn-secondary" href="index.html">Back to the shop</a></div>
+        </section>
+
+        <!-- No session id -->
+        <section id="ty-missing" hidden>
+          <img class="ty-mark" src="assets/brand/mark.svg" alt="" width="56" height="56">
+          <h1>Looking for your download?</h1>
+          <p class="ty-lead">This page shows your files right after you check out. If you already bought something, please use the download link in your order email.</p>
+          <p class="ty-help">Can't find the email? Write to <a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a> with the email address you used to buy, and I'll send your files again.</p>
+          <div class="ty-actions"><a class="btn btn-primary" href="index.html">Back to the shop</a></div>
+        </section>
+
+        <!-- Session exists but not paid / not complete -->
+        <section id="ty-unpaid" hidden>
+          <img class="ty-mark" src="assets/brand/mark.svg" alt="" width="56" height="56">
+          <h1>Your payment isn't finished yet</h1>
+          <p class="ty-lead">We couldn't confirm a completed payment for this order, so the download isn't available here.</p>
+          <p class="ty-help">If you think you were charged, please don't pay again. Email <a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a> and I'll check it for you.</p>
+          <div class="ty-actions"><a class="btn btn-primary" href="index.html">Back to the shop</a></div>
+        </section>
+
+        <!-- Unknown / invalid session -->
+        <section id="ty-invalid" hidden>
+          <img class="ty-mark" src="assets/brand/mark.svg" alt="" width="56" height="56">
+          <h1>We couldn't find that order</h1>
+          <p class="ty-lead">This order link doesn't match a purchase, so no download is shown.</p>
+          <p class="ty-help">If you bought something, please use the download link in your order email, or write to <a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a>.</p>
+          <div class="ty-actions"><a class="btn btn-primary" href="index.html">Back to the shop</a></div>
+        </section>
+
+        <!-- Verification service unreachable, or page opened without it -->
+        <section id="ty-unavailable" hidden>
+          <img class="ty-mark" src="assets/brand/mark.svg" alt="" width="56" height="56">
+          <h1>Thank you for your order!</h1>
+          <p class="ty-lead">We couldn't check your order on this page right now. Your download link is also sent by email to the address you entered at checkout, so please look in your inbox in a few minutes.</p>
+          <p class="ty-help">If nothing arrives, email <a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a> and I'll send your files.</p>
+          <div class="ty-actions"><a class="btn btn-secondary" href="index.html">Back to the shop</a></div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <img class="footer-lockup" src="assets/brand/lockup-on-forest.svg" alt="Sprouted Soul Studio" width="225" height="49" loading="lazy">
+          <p class="footer-tagline">Gentle printable planners for chronic illness pacing and joyful celebration kits for the people you love. Instant digital downloads.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#pacing">Chronic Illness &amp; Pacing</a></li>
+            <li><a href="index.html#kids-parties">Kids, Parties &amp; Books</a></li>
+            <li><a href="index.html#free-diary">Free Delayed-Crash Diary</a></li>
+            <li><a href="index.html#founder-story">Shantel's Story</a></li>
+            <li><a href="https://www.etsy.com/shop/SproutedSoulStudio" target="_blank" rel="noopener noreferrer">Etsy Shop</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect &amp; Care</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@sproutedsoulstudio.com">hello@sproutedsoulstudio.com</a></li>
+            <li><a href="privacy.html">Privacy Notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">Sprouted Soul Studio printables and digital trackers are personal organizing tools, not medical advice, diagnosis, or treatment. Please talk with your doctor or licensed healthcare provider about your care.</p>
+        <p class="footer-legal">&copy; 2026 Sprouted Soul Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    // Where the order-check service lives. Local test default: same origin (/api/...).
+    // For production this becomes the delivery function URL, e.g. https://downloads.sproutedsoulstudio.com
+    var API_BASE = (window.SSS_DELIVERY_API !== undefined) ? window.SSS_DELIVERY_API : "";
+    var states = ["ty-loading", "ty-paid", "ty-missing", "ty-unpaid", "ty-invalid", "ty-unavailable"];
+    function show(id) {
+      states.forEach(function (s) { document.getElementById(s).hidden = (s !== id); });
+      document.getElementById("ty-card").setAttribute("data-state", id.replace("ty-", ""));
+    }
+    function fmtBytes(n) {
+      if (!n && n !== 0) return "";
+      if (n >= 1048576) return (n / 1048576).toFixed(1) + " MB";
+      return Math.max(1, Math.round(n / 1024)) + " KB";
+    }
+    function fmtMoney(cents, cur) {
+      try { return new Intl.NumberFormat("en-US", { style: "currency", currency: (cur || "usd").toUpperCase() }).format(cents / 100); }
+      catch (e) { return "$" + (cents / 100).toFixed(2); }
+    }
+
+    var sid = new URLSearchParams(window.location.search).get("session_id");
+    if (!sid || !/^cs_(test|live)_[A-Za-z0-9]{10,}$/.test(sid)) { show("ty-missing"); return; }
+    if (window.location.protocol === "file:") { show("ty-unavailable"); return; }
+
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
+
+    fetch(API_BASE + "/api/order?session_id=" + encodeURIComponent(sid), {
+      method: "GET", credentials: "omit", cache: "no-store", signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) {
+      clearTimeout(timer);
+      return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, status: r.status, data: data }; });
+    }).then(function (res) {
+      var d = res.data || {};
+      if (res.ok && d.status === "paid" && Array.isArray(d.files) && d.files.length) {
+        var first = (d.customer_first_name || "").trim();
+        document.getElementById("ty-first-name").textContent = first ? ", " + first : "";
+        document.getElementById("ty-product").textContent = d.product_name || "Your printable";
+        document.getElementById("ty-amount").textContent = fmtMoney(d.amount_total || 0, d.currency);
+        if (d.customer_email_masked) document.getElementById("ty-email").textContent = d.customer_email_masked;
+        var ul = document.getElementById("ty-file-list");
+        ul.innerHTML = "";
+        d.files.forEach(function (f) {
+          var li = document.createElement("li");
+          li.className = "ty-file";
+          var label = document.createElement("span");
+          label.className = "ty-file-name";
+          label.textContent = f.label || f.name;
+          var meta = document.createElement("span");
+          meta.className = "ty-file-meta";
+          meta.textContent = f.name + (f.bytes ? " · " + fmtBytes(f.bytes) : "");
+          label.appendChild(meta);
+          var a = document.createElement("a");
+          a.className = "btn btn-primary btn-sm";
+          a.href = (/^https?:/.test(f.url) ? "" : API_BASE) + f.url;
+          a.setAttribute("download", f.name);
+          a.rel = "nofollow";
+          a.textContent = "Download";
+          li.appendChild(label); li.appendChild(a);
+          ul.appendChild(li);
+        });
+        show("ty-paid");
+      } else if (d.status === "unpaid") {
+        show("ty-unpaid");
+      } else if (res.status === 404 || d.status === "not_found" || d.status === "invalid") {
+        show("ty-invalid");
+      } else {
+        show("ty-unavailable");
+      }
+    }).catch(function () { clearTimeout(timer); show("ty-unavailable"); });
+  })();
+  </script>
+</body>
+</html>

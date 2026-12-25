@@ -3136,3 +3136,117 @@ img {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ==========================================================================
+   Mobile QA fix (Dec 25, 2026): Shantel caught cropped product thumbnails and
+   headings crowding the screen edges on iPhone.
+   1) Every product mockup / cover / gallery image shows 100% of its pixels
+      (object-fit: contain) inside a warm container. Founder portraits stay framed.
+   2) .product-detail and .hub-page share an element with .container and their
+      `padding: X 0 Y` shorthand wiped the container's side padding, so content
+      ran edge to edge. Restore comfortable side padding.
+   ========================================================================== */
+.kit-card-media {
+  background-color: var(--linen);
+}
+.kit-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.product-media img,
+.edition-media img,
+.edition-card-available .edition-media img,
+.edition-card-wide .edition-media img,
+.feb-bundle-media img,
+.collage-main img,
+.collage-stack-item img,
+.product-detail-media img,
+.kit-gallery-grid img,
+.hub-card img,
+.diary-preview-frame img {
+  object-fit: contain;
+  object-position: center;
+}
+.product-detail-media,
+.kit-gallery-grid .hub-card,
+.hub-grid .hub-card:has(> img) {
+  background-color: var(--linen);
+}
+.product-card:hover .product-media img,
+.edition-media-link:hover img {
+  transform: none;
+}
+
+.container.product-detail,
+.container.hub-page,
+.container.story-grid {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+h1, h2, h3 {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 640px) {
+  .container.product-detail,
+  .container.hub-page,
+  .container.story-grid {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  .product-detail h1,
+  .hub-card h1,
+  .hub-hero h1 {
+    font-size: clamp(1.7rem, 6.6vw, 2.1rem);
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+  .product-detail h2,
+  .hub-section h2,
+  .hub-card h2 {
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+  .hub-card {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  .kit-gallery-grid .hub-card,
+  .hub-grid .hub-card:has(> img),
+  .hub-card[style*="padding:0"] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* Long download file names in "What's included" lists must wrap instead of pushing past the screen edge */
+.hub-card li,
+.hub-card p,
+.product-detail li,
+.product-detail p,
+code {
+  overflow-wrap: anywhere;
+}
+
+/* Skip link / in-page anchors land below the sticky header, never underneath it */
+html {
+  scroll-padding-top: 7rem;
+}
+main[id],
+main [id],
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+/* Mobile QA pill button containment */
+@media (max-width: 640px) {
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}

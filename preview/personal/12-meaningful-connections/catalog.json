@@ -647,6 +647,37 @@
       "generate_detail_page": true
     },
     {
+      "month": "january",
+      "edition": "party-kit",
+      "edition_number": null,
+      "sku": "sss-103",
+      "slug": "2027-vision-board-bingo-party-kit",
+      "title": "2027 Vision Board Bingo Party Kit",
+      "subtitle": "January 2027 Special \u00b7 Party Kit",
+      "tagline": "A fun, low-pressure craft night for friends, book clubs, and cozy New Year gatherings.",
+      "description": "Printable 2027 Vision Board Bingo Party Kit: 24 pages, 6 board styles, 156 goal ideas, 2 colorways in US Letter and A4, plus phone invites.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/vbb-01-hero.jpg",
+      "gallery": [
+        "images/vbb-01-hero.jpg",
+        "images/vbb-02-whats-included.jpg",
+        "images/vbb-03-six-board-styles.jpg",
+        "images/vbb-04-goal-idea-prompts.jpg",
+        "images/vbb-05-stickers-rewards-icebreakers.jpg",
+        "images/vbb-06-colorways-phone-invites.jpg",
+        "images/vbb-07-host-guide-tent-signs.jpg",
+        "images/vbb-08-specs.jpg"
+      ],
+      "detail_path": "products/2027-vision-board-bingo-party-kit/",
+      "stripe_url": "https://buy.stripe.com/8x2fZ935G3d5fL2gGI4wM1c",
+      "etsy_url": null,
+      "pages": "24 pages \u00b7 6 board styles \u00b7 156 goal ideas \u00b7 2 colorways (Midnight & Champagne + Sage & Botanical) \u00b7 US Letter & A4 + 2 phone invites + START HERE guide",
+      "product_id": "prod_VsH7vESYC3vKeG",
+      "price_id": "price_1UqdwI1lK9r4n4QQ8kVL7Oia",
+      "payment_link_id": "plink_1Uqdwo1lK9r4n4QQMwhiJWfd"
+    },
+    {
       "month": "april",
       "edition": "one-on-one",
       "edition_number": 1,

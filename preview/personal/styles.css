@@ -257,7 +257,7 @@ p:last-child {
    Hero Section
    ========================================================================== */
 .hero {
-  padding-block: 4.25rem 4.5rem;
+  padding-block: 2.65rem 3.5rem;
   background:
     radial-gradient(circle at 88% 18%, rgba(228, 235, 221, 0.75) 0%, rgba(250, 246, 238, 0) 48%),
     linear-gradient(180deg, var(--paper) 0%, #F7F1E5 100%);
@@ -272,24 +272,43 @@ p:last-child {
 }
 
 .hero h1 {
-  font-size: clamp(2.25rem, 3.6vw, 3.35rem);
-  margin-bottom: 1.25rem;
+  font-size: clamp(2.15rem, 3.4vw, 3.15rem);
+  margin-bottom: 1rem;
   color: var(--ink);
 }
 
+.hero .eyebrow {
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+}
+
+@media (min-width: 1100px) {
+  .hero .eyebrow {
+    white-space: nowrap;
+  }
+}
+
 .hero-lead {
-  font-size: 1.15rem;
-  line-height: 1.65;
+  font-size: 1.1rem;
+  line-height: 1.6;
   color: var(--soft);
-  max-width: 52ch;
-  margin-bottom: 1.85rem;
+  max-width: 54ch;
+  margin-bottom: 1.35rem;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  margin-bottom: 1.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.hero-price-note {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--soft);
+  margin: 0 0 1.25rem;
+  max-width: 54ch;
 }
 
 .hero-meta {
@@ -1058,6 +1077,8 @@ p:last-child {
 
   .hero-actions .btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
   }
 
   .collage-grid {
@@ -1370,7 +1391,7 @@ section[id] { scroll-margin-top: 6.5rem; }
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin-bottom: 1.35rem;
+  margin-bottom: 1rem;
 }
 
 .hero-welcome-avatar {
@@ -1631,7 +1652,7 @@ section[id] { scroll-margin-top: 6.5rem; }
 .hero-founder-link { margin-top: 0; margin-left: auto; }
 
 /* ==========================================================================
-   Personal preview: 12 Meaningful Connections a Year + Stripe test-mode buttons (Dec 24, 2026)
+   Personal preview: 12 Meaningful Connections + Stripe test-mode buttons (Dec 24, 2026)
    ========================================================================== */
 .preview-banner {
   background-color: #3b2f2f;
@@ -2088,4 +2109,196 @@ section[id] { scroll-margin-top: 6.5rem; }
 @media (min-width: 761px) and (max-width: 1023px) {
   .header-inner { flex-wrap: wrap; row-gap: 0.25rem; }
   .site-nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 0.25rem; }
+}
+
+/* ==========================================================================
+   February: Website-Exclusive Direct-Buy Multi-Buy + live Stripe cards
+   (personal preview, Dec 24, 2026)
+   ========================================================================== */
+.feb-direct-perk {
+  margin: 0 0 1.5rem;
+  padding: clamp(1.1rem, 2.4vw, 1.6rem) clamp(1rem, 2.6vw, 1.75rem);
+  background-color: var(--paper);
+  border: 1px solid #E3C9C4;
+  border-left: 5px solid #A0314E;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+}
+.feb-direct-perk-badge {
+  display: inline-block;
+  padding: 0.32rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background-color: #A0314E;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+.feb-direct-perk-title {
+  margin: 0.7rem 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.9vw, 1.4rem);
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--forest);
+}
+.feb-direct-perk-etsy { color: #7A2540; font-weight: 600; }
+.feb-direct-perk-tiers {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.feb-tier {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  text-align: center;
+  padding: 0.85rem 0.75rem;
+  background-color: var(--linen);
+  border: 1px solid #D9CFBC;
+  border-radius: var(--radius-md);
+}
+.feb-tier-best {
+  background-color: #FBEAEC;
+  border: 2px solid #A0314E;
+}
+.feb-tier-qty {
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+.feb-tier-best .feb-tier-qty { color: #7A2540; }
+.feb-tier-save {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--forest);
+}
+.feb-tier-total { font-family: var(--font-body); font-size: 1rem; font-weight: 700; color: var(--ink); }
+.feb-tier-code { margin-top: 0.3rem; font-size: 0.9rem; color: var(--soft); }
+.feb-tier-code code {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 6px;
+  border: 1px dashed #A0314E;
+  background-color: var(--paper-pure);
+  color: #7A2540;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.feb-direct-perk-how {
+  margin: 0 0 0.6rem;
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.feb-direct-perk-how strong { color: var(--forest); }
+.feb-direct-perk-preview-note {
+  margin: 0;
+  padding-top: 0.55rem;
+  border-top: 1px dashed #D9CFBC;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--soft);
+  font-style: italic;
+}
+
+/* Clickable edition hero images */
+.edition-media-link {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+.edition-media-link img { transition: transform 0.35s var(--ease); }
+.edition-media-link:hover img { transform: scale(1.02); }
+.edition-media-link:focus-visible { outline: 3px solid var(--forest); outline-offset: -3px; }
+
+/* Live buy row on each February card */
+.edition-buy-live {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+.edition-price-line {
+  margin: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.7rem;
+}
+.edition-price {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--forest);
+}
+.edition-delivery { font-size: 0.88rem; font-weight: 700; color: var(--soft); }
+.edition-buy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+}
+.edition-buy-btn { min-height: 46px; padding: 0.75rem 1.4rem; }
+.edition-etsy-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #7A2540;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.edition-etsy-link:hover { color: #A0314E; text-decoration-thickness: 2px; }
+
+@media (max-width: 760px) {
+  .feb-direct-perk-tiers { grid-template-columns: 1fr; gap: 0.6rem; }
+  .feb-tier { padding: 0.75rem 0.9rem; }
+  .feb-tier-save { font-size: 1.25rem; }
+  .edition-delivery { white-space: nowrap; }
+}
+@media (max-width: 420px) {
+  .edition-buy-actions { flex-direction: column; align-items: stretch; }
+  .edition-buy-btn { width: 100%; }
+  .edition-etsy-link { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edition-media-link img { transition: none; }
+  .edition-media-link:hover img { transform: none; }
+}
+
+/* Edition 5 (Larger Group) spans both columns below the 2x2 grid on desktop */
+.edition-card-wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+}
+.edition-card-wide .edition-media { height: auto; align-self: center; }
+.edition-card-wide .edition-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  .edition-card-wide { grid-template-columns: 1fr; }
+  .edition-card-wide .edition-media img { height: auto; aspect-ratio: 4 / 3; }
 }

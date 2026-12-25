@@ -1631,7 +1631,7 @@ section[id] { scroll-margin-top: 6.5rem; }
 .hero-founder-link { margin-top: 0; margin-left: auto; }
 
 /* ==========================================================================
-   Personal preview: 12 Celebrations a Year + Stripe test-mode buttons (Dec 24, 2026)
+   Personal preview: 12 Meaningful Connections a Year + Stripe test-mode buttons (Dec 24, 2026)
    ========================================================================== */
 .preview-banner {
   background-color: #3b2f2f;
@@ -1974,4 +1974,118 @@ section[id] { scroll-margin-top: 6.5rem; }
   .edition-grid { grid-template-columns: 1fr; }
   .edition-card-available { grid-template-columns: 1fr; }
   .edition-card-available .edition-media img { aspect-ratio: 4 / 3; height: auto; }
+}
+
+/* ==========================================================================
+   February 4-Edition Suite + Bundle (personal preview, Dec 24, 2026)
+   Proposed prices are draft proposals awaiting Shantel's final pricing OK.
+   ========================================================================== */
+.feb-pricing-note {
+  margin: 0 0 1.25rem;
+  padding: 0.8rem 1rem;
+  background-color: #FFF8E8;
+  border: 1px dashed #B8862B;
+  border-radius: var(--radius-md);
+  color: #5A4314;
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.feb-bundle-card {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  align-items: center;
+  margin-bottom: 1.25rem;
+  border: 2px solid #A0314E;
+  box-shadow: 0 10px 28px rgba(122, 37, 64, 0.14);
+}
+/* Keep the full 4:3 bundle hero visible (no side cropping) */
+.feb-bundle-media { height: auto; align-self: center; background-color: #FBF1EE; }
+.feb-bundle-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.feb-bundle-card .edition-body { justify-content: center; padding: 1.6rem 1.75rem; }
+.feb-bundle-card .edition-body h4 { font-size: clamp(1.5rem, 2.4vw, 1.85rem); color: #7A2540; }
+.feb-bundle-card .edition-for { background-color: #A0314E; color: #fff; }
+
+.edition-includes {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+  color: var(--soft);
+}
+.edition-includes li { position: relative; padding-left: 1.4rem; }
+.edition-includes li::before {
+  content: "\2665";
+  position: absolute;
+  left: 0;
+  color: #A0314E;
+}
+
+.edition-formats {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #7A2540 !important;
+  margin: 0 0 0.9rem !important;
+}
+
+.edition-buy-proposed {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+.proposed-price-wrap { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.proposed-pill {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  border: 1px dashed #B8862B;
+  background-color: #FFF8E8;
+  color: #5A4314;
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.proposed-pill-save { background-color: #FBEAEC; border-color: #A0314E; color: #7A2540; }
+.proposed-note { font-size: 0.84rem; color: var(--soft); font-style: italic; }
+
+.edition-base-kit {
+  margin: 0.85rem 0 0 !important;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.edition-base-kit a { font-weight: 700; }
+
+/* Four February editions: balanced 2 x 2 grid on desktop */
+.feb-feature .edition-grid { grid-template-columns: repeat(2, 1fr); }
+
+@media (max-width: 900px) {
+  .feb-bundle-card { grid-template-columns: 1fr; }
+  .feb-bundle-media img { height: auto; }
+  .feb-feature .edition-grid { grid-template-columns: 1fr; }
+}
+
+/* Mobile nav: the longer "12 Meaningful Connections" label wraps onto a second line
+   instead of pushing "Story" off-screen (scroll still available as a fallback). */
+@media (max-width: 760px) {
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0 1.1rem;
+    overflow-x: visible;
+  }
+  .nav-links a { min-height: 40px; }
+}
+
+/* Tablet header: keep each nav label on one line; let the nav drop to its own row when tight. */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1023px) {
+  .header-inner { flex-wrap: wrap; row-gap: 0.25rem; }
+  .site-nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 0.25rem; }
 }

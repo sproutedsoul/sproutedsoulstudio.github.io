@@ -257,7 +257,7 @@ p:last-child {
    Hero Section
    ========================================================================== */
 .hero {
-  padding-block: 4.25rem 4.5rem;
+  padding-block: 2.65rem 3.5rem;
   background:
     radial-gradient(circle at 88% 18%, rgba(228, 235, 221, 0.75) 0%, rgba(250, 246, 238, 0) 48%),
     linear-gradient(180deg, var(--paper) 0%, #F7F1E5 100%);
@@ -272,24 +272,43 @@ p:last-child {
 }
 
 .hero h1 {
-  font-size: clamp(2.25rem, 3.6vw, 3.35rem);
-  margin-bottom: 1.25rem;
+  font-size: clamp(2.15rem, 3.4vw, 3.15rem);
+  margin-bottom: 1rem;
   color: var(--ink);
 }
 
+.hero .eyebrow {
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+}
+
+@media (min-width: 1100px) {
+  .hero .eyebrow {
+    white-space: nowrap;
+  }
+}
+
 .hero-lead {
-  font-size: 1.15rem;
-  line-height: 1.65;
+  font-size: 1.1rem;
+  line-height: 1.6;
   color: var(--soft);
-  max-width: 52ch;
-  margin-bottom: 1.85rem;
+  max-width: 54ch;
+  margin-bottom: 1.35rem;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  margin-bottom: 1.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.hero-price-note {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--soft);
+  margin: 0 0 1.25rem;
+  max-width: 54ch;
 }
 
 .hero-meta {
@@ -1370,7 +1389,7 @@ section[id] { scroll-margin-top: 6.5rem; }
   display: flex;
   align-items: center;
   gap: 0.9rem;
-  margin-bottom: 1.35rem;
+  margin-bottom: 1rem;
 }
 
 .hero-welcome-avatar {
@@ -1631,7 +1650,7 @@ section[id] { scroll-margin-top: 6.5rem; }
 .hero-founder-link { margin-top: 0; margin-left: auto; }
 
 /* ==========================================================================
-   Personal preview: 12 Meaningful Connections a Year + Stripe test-mode buttons (Dec 24, 2026)
+   Personal preview: 12 Meaningful Connections + Stripe test-mode buttons (Dec 24, 2026)
    ========================================================================== */
 .preview-banner {
   background-color: #3b2f2f;

@@ -80,7 +80,7 @@
   <!-- End MailerLite Universal -->
 </head>
 <body id="top">
-  <div class="preview-banner" role="note"><strong>Preview only, not your live homepage.</strong> February Editions 1&ndash;4 use <em>live</em> Stripe checkout (with website-only multi-buy codes) and Edition 5 links to its live Etsy listing; older pacing &amp; party cards further down still use Stripe test-mode.</div>
+  <div class="preview-banner" role="note"><strong>Preview only, not your live homepage.</strong> February Editions 1&ndash;4 use <em>live</em> Stripe checkout (with website-only multi-buy codes) and Edition 5 links to its live Etsy listing; each product now opens its own details page (with a &ldquo;Back to Sprouted Soul Studio&rdquo; button), where the pacing &amp; party checkout buttons still use Stripe test mode.</div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- Header -->
@@ -100,6 +100,14 @@
         <ul class="nav-links">
           <li><a href="#celebrations">12 Meaningful Connections</a></li>
           <li><a href="#pacing">Pacing</a></li>
+          <li class="nav-more">
+            <button type="button" class="nav-more-btn" aria-expanded="false" aria-controls="nav-more-menu">More <span aria-hidden="true">&#9662;</span></button>
+            <ul class="nav-more-menu" id="nav-more-menu" hidden>
+              <li><a href="aging-parents/"><span class="nav-more-name">Aging Parents</span><span class="nav-more-desc">Caregiver tools &amp; visits</span></a></li>
+              <li><a href="disability/"><span class="nav-more-name">Disability</span><span class="nav-more-desc">Paperwork organizers</span></a></li>
+              <li><a href="#wellness"><span class="nav-more-name">Women&rsquo;s Wellness</span><span class="nav-more-desc">Gentle reflection printables</span></a></li>
+            </ul>
+          </li>
           <li><a href="#kids-parties">Parties</a></li>
           <li><a href="#shop-direct">Shop</a></li>
           <li><a href="#free-diary">Free Diary</a></li>
@@ -287,7 +295,7 @@
               <!-- Edition 1: Grandma & Grandkids -->
               <article class="edition-card">
                 <div class="edition-media">
-                  <a class="edition-media-link" href="products/valentines-princes-princesses-tea-party/" aria-label="Buy Edition 1, Valentine&rsquo;s Princes &amp; Princesses Tea Party, direct for $12.99 with secure Stripe checkout">
+                  <a class="edition-media-link" href="products/valentines-princes-princesses-tea-party/" aria-label="View details for Edition 1, Valentine&rsquo;s Princes &amp; Princesses Tea Party, $12.99">
                   <img src="assets/products/feb-edition-1-grandma-tea-party.jpg" alt="Edition 1 cover: Sweetheart Tea Party, Grandma and Grandkids printable tea party kit, showing the Wiggly Royals cover, grandparent royal invitations, and the Invite a Helper Prep Checklist, with badges for 25 printable pages and US Letter plus A4" width="1200" height="900" loading="lazy">
                 </a>
                 </div>
@@ -299,8 +307,7 @@
                   <div class="edition-buy edition-buy-live">
                     <p class="edition-price-line"><span class="edition-price">$12.99</span><span class="edition-delivery">Instant digital download &middot; US Letter &amp; A4</span></p>
                     <div class="edition-buy-actions">
-                      <a class="btn btn-primary edition-buy-btn" href="products/valentines-princes-princesses-tea-party/" aria-label="Buy Edition 1, Valentine&rsquo;s Princes &amp; Princesses Tea Party, direct for $12.99 with secure Stripe checkout">View details &middot; $12.99</a>
-                      <a class="edition-etsy-link" href="products/valentines-princes-princesses-tea-party/" aria-label="Edition 1, Valentine&rsquo;s Princes &amp; Princesses Tea Party, also on Etsy for $12.99">See price &amp; options</a>
+                      <a class="btn btn-primary edition-buy-btn" href="products/valentines-princes-princesses-tea-party/" aria-label="View details for Edition 1, Valentine&rsquo;s Princes &amp; Princesses Tea Party, $12.99">View details &middot; $12.99</a>
                     </div>
                   </div>
                 </div>
@@ -309,7 +316,7 @@
               <!-- Edition 2: Mom & Kids / Friends -->
               <article class="edition-card">
                 <div class="edition-media">
-                  <a class="edition-media-link" href="products/sweetheart-party-pack/" aria-label="Buy Edition 2, Sweetheart Party Pack, direct for $12.99 with secure Stripe checkout">
+                  <a class="edition-media-link" href="products/sweetheart-party-pack/" aria-label="View details for Edition 2, Sweetheart Party Pack, $12.99">
                   <img src="assets/products/feb-edition-2-mom-kids-sweetheart.jpg" alt="Edition 2 cover: Sweetheart Party Pack, Mom and Kids Valentine's printable party kit, showing the welcome sign, Love Bug Picture Bingo, cover page, and treat party pages, with badges for 14 pages plus text invite, US Letter plus A4, and 2 colorways" width="1200" height="900" loading="lazy">
                 </a>
                 </div>
@@ -321,8 +328,7 @@
                   <div class="edition-buy edition-buy-live">
                     <p class="edition-price-line"><span class="edition-price">$12.99</span><span class="edition-delivery">Instant digital download &middot; US Letter &amp; A4</span></p>
                     <div class="edition-buy-actions">
-                      <a class="btn btn-primary edition-buy-btn" href="products/sweetheart-party-pack/" aria-label="Buy Edition 2, Sweetheart Party Pack, direct for $12.99 with secure Stripe checkout">View details &middot; $12.99</a>
-                      <a class="edition-etsy-link" href="products/sweetheart-party-pack/" aria-label="Edition 2, Sweetheart Party Pack, also on Etsy for $12.99">See price &amp; options</a>
+                      <a class="btn btn-primary edition-buy-btn" href="products/sweetheart-party-pack/" aria-label="View details for Edition 2, Sweetheart Party Pack, $12.99">View details &middot; $12.99</a>
                     </div>
                   </div>
                 </div>
@@ -331,7 +337,7 @@
               <!-- Edition 3: Romantic Partner -->
               <article class="edition-card">
                 <div class="edition-media">
-                  <a class="edition-media-link" href="products/cozy-done-for-you-date-night/" aria-label="Buy Edition 3, Cozy Done-for-You Date Night, direct for $12.99 with secure Stripe checkout">
+                  <a class="edition-media-link" href="products/cozy-done-for-you-date-night/" aria-label="View details for Edition 3, Cozy Done-for-You Date Night, $12.99">
                   <img src="assets/products/feb-edition-3-cozy-date-night.jpg" alt="Edition 3 cover: Cozy Date Night, romantic done-for-you at-home date night kit, showing candlelight dinner and dessert menus, romantic conversation cards, and love coupons, with badges for 12 printable pages, US Letter plus A4, and Helper Checklist" width="1200" height="900" loading="lazy">
                 </a>
                 </div>
@@ -343,8 +349,7 @@
                   <div class="edition-buy edition-buy-live">
                     <p class="edition-price-line"><span class="edition-price">$12.99</span><span class="edition-delivery">Instant digital download &middot; US Letter &amp; A4</span></p>
                     <div class="edition-buy-actions">
-                      <a class="btn btn-primary edition-buy-btn" href="products/cozy-done-for-you-date-night/" aria-label="Buy Edition 3, Cozy Done-for-You Date Night, direct for $12.99 with secure Stripe checkout">View details &middot; $12.99</a>
-                      <a class="edition-etsy-link" href="products/cozy-done-for-you-date-night/" aria-label="Edition 3, Cozy Done-for-You Date Night, also on Etsy for $12.99">See price &amp; options</a>
+                      <a class="btn btn-primary edition-buy-btn" href="products/cozy-done-for-you-date-night/" aria-label="View details for Edition 3, Cozy Done-for-You Date Night, $12.99">View details &middot; $12.99</a>
                     </div>
                   </div>
                 </div>
@@ -353,7 +358,7 @@
               <!-- Edition 4: Adult Friend -->
               <article class="edition-card">
                 <div class="edition-media">
-                  <a class="edition-media-link" href="products/galentines-best-friend-night-in/" aria-label="Buy Edition 4, Galentine&rsquo;s / Best-Friend Night In, direct for $12.99 with secure Stripe checkout">
+                  <a class="edition-media-link" href="products/galentines-best-friend-night-in/" aria-label="View details for Edition 4, Galentine&rsquo;s / Best-Friend Night In, $12.99">
                   <img src="assets/products/feb-edition-4-galentines-night-in.jpg" alt="Edition 4 cover: Galentine's Night In, Best-Friend and Sister printable party kit, showing the Welcome Friend sign, heart-glasses photo-booth props, and Friendship Bingo, with badges for 12 printable pages, US Letter plus A4, and Cozy and Inclusive" width="1200" height="900" loading="lazy">
                 </a>
                 </div>
@@ -365,8 +370,7 @@
                   <div class="edition-buy edition-buy-live">
                     <p class="edition-price-line"><span class="edition-price">$12.99</span><span class="edition-delivery">Instant digital download &middot; US Letter &amp; A4</span></p>
                     <div class="edition-buy-actions">
-                      <a class="btn btn-primary edition-buy-btn" href="products/galentines-best-friend-night-in/" aria-label="Buy Edition 4, Galentine&rsquo;s / Best-Friend Night In, direct for $12.99 with secure Stripe checkout">View details &middot; $12.99</a>
-                      <a class="edition-etsy-link" href="products/galentines-best-friend-night-in/" aria-label="Edition 4, Galentine&rsquo;s / Best-Friend Night In, also on Etsy for $12.99">See price &amp; options</a>
+                      <a class="btn btn-primary edition-buy-btn" href="products/galentines-best-friend-night-in/" aria-label="View details for Edition 4, Galentine&rsquo;s / Best-Friend Night In, $12.99">View details &middot; $12.99</a>
                     </div>
                   </div>
                 </div>
@@ -375,7 +379,7 @@
               <!-- Edition 5: Larger Group (6+ Adults) - Compliance-cleared preview (audit row 136) -->
               <article class="edition-card edition-card-wide">
                 <div class="edition-media">
-                  <a class="edition-media-link" href="products/cozy-valentines-dessert-game-night/" aria-label="Buy Edition 5, Cozy Valentine&rsquo;s Dessert and Game Night, on Etsy for $12.99">
+                  <a class="edition-media-link" href="products/cozy-valentines-dessert-game-night/" aria-label="View details for Edition 5, Cozy Valentine&rsquo;s Dessert and Game Night, $12.99">
                   <img src="assets/products/feb-edition-5-larger-group.jpg" alt="Edition 5 cover: Cozy Valentine's Dessert and Game Night printable kit for 6 or more adults, showing dessert bar menus, icebreaker bingo, Valentine trivia, and the Invite a Helper Prep Checklist" width="1200" height="900" loading="lazy">
                 </a>
                 </div>
@@ -387,7 +391,7 @@
                   <div class="edition-buy edition-buy-live">
                     <p class="edition-price-line"><span class="edition-price">$12.99</span><span class="edition-delivery">Instant digital download &middot; US Letter &amp; A4</span></p>
                     <div class="edition-buy-actions">
-                      <a class="btn btn-primary edition-buy-btn" href="products/cozy-valentines-dessert-game-night/" aria-label="Buy Edition 5, Cozy Valentine&rsquo;s Dessert and Game Night, on Etsy for $12.99">View details &middot; $12.99</a>
+                      <a class="btn btn-primary edition-buy-btn" href="products/cozy-valentines-dessert-game-night/" aria-label="View details for Edition 5, Cozy Valentine&rsquo;s Dessert and Game Night, $12.99">View details &middot; $12.99</a>
                       <span class="proposed-note">Direct Stripe checkout link coming next</span>
                     </div>
                   </div>
@@ -470,7 +474,6 @@
                 <span class="product-price-wrap"><span class="product-price">$29.00</span><span class="product-badge-note">Instant Download</span></span>
                 <div class="stripe-buy-actions">
                   <a class="btn btn-primary btn-sm" href="products/complete-pacing-system-bundle/">View details &middot; $29.00</a>
-                  <a class="text-link stripe-etsy-alt" href="products/complete-pacing-system-bundle/">See price &amp; options</a>
                 </div>
               </div>
             </div>
@@ -508,7 +511,6 @@
                 <span class="product-price-wrap"><span class="product-price">$19.99</span><span class="product-badge-note">Instant Download</span></span>
                 <div class="stripe-buy-actions">
                   <a class="btn btn-primary btn-sm" href="products/chronic-illness-medical-binder/">View details &middot; $19.99</a>
-                  <a class="text-link stripe-etsy-alt" href="products/chronic-illness-medical-binder/">See price &amp; options</a>
                 </div>
               </div>
             </div>
@@ -520,6 +522,30 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 7.5 4 3 4c0 5 3 8 9 8Z"/><path d="M12 12c0-5 4.5-8 9-8 0 5-3 8-9 8Z"/></svg>
           </span>
           <p><strong>New here?</strong> Start with our <a href="#free-diary">free 2-Minute Delayed-Crash Diary</a>, a simple one-line-a-day sheet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- More ways we help: Aging Parents + Disability hubs (WAP-9, Dec 24, 2026) -->
+    <section class="section more-ways" id="more-ways" aria-labelledby="more-ways-heading">
+      <div class="container">
+        <div class="more-ways-head">
+          <span class="eyebrow">More ways we help</span>
+          <h2 id="more-ways-heading">Gentle organizing for the people caring, and the people keeping records</h2>
+        </div>
+        <div class="more-ways-grid">
+          <a class="more-ways-card" href="aging-parents/">
+            <span class="more-ways-kicker">Aging Parents</span>
+            <span class="more-ways-title">Caring for Mom or Dad, with everyone on the same page</span>
+            <span class="more-ways-desc">Shared caregiver tools, a printable care binder, and gentle visit ideas for families supporting aging parents.</span>
+            <span class="more-ways-cta">Explore Aging Parents <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="more-ways-card" href="disability/">
+            <span class="more-ways-kicker">Disability</span>
+            <span class="more-ways-title">Keep your records, dates and daily notes in one calm place</span>
+            <span class="more-ways-desc">Brain-fog-friendly organizers for paperwork days, appointments, and how your days really go.</span>
+            <span class="more-ways-cta">Explore Disability <span aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -594,7 +620,6 @@
                 <span class="product-price-wrap"><span class="product-price">$39.00</span><span class="product-badge-note">Instant Download</span></span>
                 <div class="stripe-buy-actions">
                   <a class="btn btn-primary btn-sm" href="products/little-love-bug-baby-shower-8-color-bundle/">View details &middot; $39.00</a>
-                  <a class="text-link stripe-etsy-alt" href="products/little-love-bug-baby-shower-8-color-bundle/">See price &amp; options</a>
                 </div>
               </div>
             </div>
@@ -617,7 +642,7 @@
           <div class="section-header-copy">
             <span class="eyebrow">Shop Direct &middot; Stripe Test Mode</span>
             <h2 id="shop-direct-heading">Every Sprouted Soul Studio printable, ready to buy here</h2>
-            <p>Buy securely on this site with a card, Apple Pay, or Google Pay. Every item is an instant digital download. Prefer Etsy? Each item also has an &ldquo;Also on Etsy&rdquo; link.</p>
+            <p>Buy securely on this site with a card, Apple Pay, or Google Pay. Every item is an instant digital download. Open any item to see its details, price, and checkout options, including Etsy.</p>
           </div>
         </div>
         <h3 class="stripe-group-title">Pacing, chronic illness &amp; caregiving</h3>
@@ -627,7 +652,6 @@
             <span class="stripe-catalog-price">$9.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/one-line-pacing-log/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/one-line-pacing-log/">See price &amp; options</a>
             </span>
           </li>
 
@@ -636,7 +660,6 @@
             <span class="stripe-catalog-price">$9.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/energy-cost-planner/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/energy-cost-planner/">See price &amp; options</a>
             </span>
           </li>
 
@@ -645,7 +668,6 @@
             <span class="stripe-catalog-price">$12.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/pem-pattern-finder/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/pem-pattern-finder/">See price &amp; options</a>
             </span>
           </li>
 
@@ -654,7 +676,6 @@
             <span class="stripe-catalog-price">$12.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/doctor-paperwork-kit/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/doctor-paperwork-kit/">See price &amp; options</a>
             </span>
           </li>
 
@@ -663,7 +684,6 @@
             <span class="stripe-catalog-price">$7.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/severe-day-carer-kit/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/severe-day-carer-kit/">See price &amp; options</a>
             </span>
           </li>
 
@@ -672,7 +692,6 @@
             <span class="stripe-catalog-price">$9.00</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/mindset-kit/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/mindset-kit/">See price &amp; options</a>
             </span>
           </li>
 
@@ -681,7 +700,6 @@
             <span class="stripe-catalog-price">$9.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/2027-gentle-pacing-planner/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/2027-gentle-pacing-planner/">See price &amp; options</a>
             </span>
           </li>
 
@@ -690,7 +708,6 @@
             <span class="stripe-catalog-price">$13.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/family-caregiver-command-binder/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/family-caregiver-command-binder/">See price &amp; options</a>
             </span>
           </li>
 
@@ -702,7 +719,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-pink-rose-garden/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-pink-rose-garden/">See price &amp; options</a>
             </span>
           </li>
 
@@ -711,7 +727,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-cream-blush/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-cream-blush/">See price &amp; options</a>
             </span>
           </li>
 
@@ -720,7 +735,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-classic-red-black/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-classic-red-black/">See price &amp; options</a>
             </span>
           </li>
 
@@ -729,7 +743,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-aqua-sage/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-aqua-sage/">See price &amp; options</a>
             </span>
           </li>
 
@@ -738,7 +751,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-little-blue/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-little-blue/">See price &amp; options</a>
             </span>
           </li>
 
@@ -747,7 +759,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-little-sunshine/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-little-sunshine/">See price &amp; options</a>
             </span>
           </li>
 
@@ -756,7 +767,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-peach-apricot/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-peach-apricot/">See price &amp; options</a>
             </span>
           </li>
 
@@ -765,7 +775,6 @@
             <span class="stripe-catalog-price">$16.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/love-bug-baby-shower-boho-terracotta/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/love-bug-baby-shower-boho-terracotta/">See price &amp; options</a>
             </span>
           </li>
 
@@ -774,7 +783,6 @@
             <span class="stripe-catalog-price">$6.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/ladybug-baby-shower-games/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/ladybug-baby-shower-games/">See price &amp; options</a>
             </span>
           </li>
 
@@ -786,7 +794,6 @@
             <span class="stripe-catalog-price">$12.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/ladybug-birthday-party-set/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/ladybug-birthday-party-set/">See price &amp; options</a>
             </span>
           </li>
 
@@ -795,7 +802,6 @@
             <span class="stripe-catalog-price">$6.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/ladybug-birthday-games/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/ladybug-birthday-games/">See price &amp; options</a>
             </span>
           </li>
 
@@ -804,7 +810,6 @@
             <span class="stripe-catalog-price">$7.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/valentine-class-cards-love-bug/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/valentine-class-cards-love-bug/">See price &amp; options</a>
             </span>
           </li>
 
@@ -813,7 +818,6 @@
             <span class="stripe-catalog-price">$7.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/gentle-lent-easter-family-kit/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/gentle-lent-easter-family-kit/">See price &amp; options</a>
             </span>
           </li>
 
@@ -822,7 +826,6 @@
             <span class="stripe-catalog-price">$8.99</span>
             <span class="stripe-catalog-actions">
               <a class="btn btn-primary btn-sm" href="products/graduation-party-set/">View details</a>
-              <a class="text-link stripe-etsy-alt" href="products/graduation-party-set/">See price &amp; options</a>
             </span>
           </li>
 
@@ -985,6 +988,8 @@
           <ul class="footer-links">
             <li><a href="#celebrations">12 Meaningful Connections</a></li>
             <li><a href="#pacing">Chronic Illness &amp; Pacing</a></li>
+            <li><a href="aging-parents/">Aging Parents</a></li>
+            <li><a href="disability/">Disability</a></li>
             <li><a href="#wellness">Women's Wellness</a></li>
             <li><a href="#kids-parties">Kids, Parties &amp; Books</a></li>
             <li><a href="#shop-direct">Shop All Printables</a></li>
@@ -1019,5 +1024,6 @@
       </div>
     </div>
   </footer>
+  <script src="nav-more.js" defer></script>
 </body>
 </html>

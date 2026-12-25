@@ -1,0 +1,365 @@
+{
+  "series": "12 Meaningful Connections",
+  "price_single": "$12.99",
+  "multibuy_discounts": [
+    {
+      "qty": 2,
+      "percent_off": 10,
+      "example_total": "$23.38",
+      "code": "CONNECT10"
+    },
+    {
+      "qty": 3,
+      "percent_off": 15,
+      "example_total": "$33.12",
+      "code": "CONNECT15"
+    },
+    {
+      "qty": 4,
+      "percent_off": 20,
+      "example_total": "$41.57",
+      "code": "CONNECT20"
+    }
+  ],
+  "months": [
+    {
+      "key": "january",
+      "short": "Jan",
+      "name": "January",
+      "num": 1,
+      "mechanic": "Memory jar & wish cards",
+      "mechanic_desc": "Tell stories, save slips, and share wishes for the year ahead."
+    },
+    {
+      "key": "february",
+      "short": "Feb",
+      "name": "February",
+      "num": 2,
+      "mechanic": "Mixed Valentine hosting",
+      "mechanic_desc": "Tea party, kids' party, date-night conversation, best-friend night in, dessert & game night, and cozy elderly visits."
+    },
+    {
+      "key": "march",
+      "short": "Mar",
+      "name": "March",
+      "num": 3,
+      "mechanic": "Clue-trail scavenger hunt",
+      "mechanic_desc": "Follow gentle indoor, porch, or yard clue trails \u2014 plus a large-print Spring Memory Walk for older loved ones."
+    },
+    {
+      "key": "april",
+      "short": "Apr",
+      "name": "April",
+      "num": 4,
+      "mechanic": "Planting & make bar",
+      "mechanic_desc": "Plant, tag, and make something small together at a relaxed table."
+    },
+    {
+      "key": "may",
+      "short": "May",
+      "name": "May",
+      "num": 5,
+      "mechanic": "Appreciation interview banquet",
+      "mechanic_desc": "Interview someone you love and keep their answers as a lasting keepsake."
+    },
+    {
+      "key": "june",
+      "short": "Jun",
+      "name": "June",
+      "num": 6,
+      "mechanic": "Friendly bracket challenge",
+      "mechanic_desc": "Rank everyday favorites together in a lighthearted, seated bracket."
+    },
+    {
+      "key": "july",
+      "short": "Jul",
+      "name": "July",
+      "num": 7,
+      "mechanic": "Porch picnic & story cards",
+      "mechanic_desc": "Share a simple indoor or porch blanket meal with family-story cards."
+    },
+    {
+      "key": "august",
+      "short": "Aug",
+      "name": "August",
+      "num": 8,
+      "mechanic": "Tasting flight",
+      "mechanic_desc": "Taste a few small alcohol-free samples (tea, fruit, lemonade, or ice cream) and rate them together."
+    },
+    {
+      "key": "september",
+      "short": "Sep",
+      "name": "September",
+      "num": 9,
+      "mechanic": "Harvest trivia",
+      "mechanic_desc": "Play low-stakes autumn trivia in pairs or relaxed teams."
+    },
+    {
+      "key": "october",
+      "short": "Oct",
+      "name": "October",
+      "num": 10,
+      "mechanic": "Cozy movie or board-game lounge",
+      "mechanic_desc": "Watch a favorite film or play a gentle game, then talk with prompt cards (zero fright themes)."
+    },
+    {
+      "key": "november",
+      "short": "Nov",
+      "name": "November",
+      "num": 11,
+      "mechanic": "Gratitude circle & potluck",
+      "mechanic_desc": "Pass simple thank-you cards around the table with an easy shared meal."
+    },
+    {
+      "key": "december",
+      "short": "Dec",
+      "name": "December",
+      "num": 12,
+      "mechanic": "Cookie decorating bar & tradition swap",
+      "mechanic_desc": "Decorate cookies, trade a favorite tradition, and keep an ornament card."
+    }
+  ],
+  "editions": [
+    {
+      "key": "kids-grandkids",
+      "label": "Kids & Grandkids",
+      "short": "Kids & Grandkids"
+    },
+    {
+      "key": "one-on-one",
+      "label": "One-on-One",
+      "short": "One-on-One"
+    },
+    {
+      "key": "romantic-partner",
+      "label": "Romantic Partner / Date Night",
+      "short": "Romantic Partner"
+    },
+    {
+      "key": "larger-group",
+      "label": "Larger Group 6+",
+      "short": "Larger Group 6+"
+    },
+    {
+      "key": "elderly",
+      "label": "Elderly Loved Ones",
+      "short": "Elderly Loved Ones"
+    }
+  ],
+  "items": [
+    {
+      "month": "february",
+      "edition": "kids-grandkids",
+      "edition_number": 1,
+      "slug": "valentines-princes-princesses-tea-party",
+      "title": "Valentine's Princes & Princesses Tea Party",
+      "subtitle": "Grandma & Grandkids Edition",
+      "description": "A cozy royal tea party for grandparents and grandkids: invitations, welcome sign, menu card, gentle games, keepsake, and an Invite a Helper checklist.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-1-grandma-tea-party.jpg",
+      "detail_path": "products/valentines-princes-princesses-tea-party/",
+      "stripe_url": "https://buy.stripe.com/eVq4gr35G8xpaqIfCE4wM00",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4643807177",
+      "sku": "sss-27"
+    },
+    {
+      "month": "february",
+      "edition": "kids-grandkids",
+      "edition_number": 2,
+      "slug": "sweetheart-party-pack",
+      "title": "Sweetheart Party Pack",
+      "subtitle": "Mom & Kids Edition \u00b7 Both Colorways",
+      "description": "A joyful, low-prep Valentine gathering for parents and kids with invitations, banners, snack cards, seated-friendly activities, and both colorway PDFs.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-2-mom-kids-sweetheart.jpg",
+      "detail_path": "products/sweetheart-party-pack/",
+      "stripe_url": "https://buy.stripe.com/cNibIT49K4h9aqI9eg4wM01",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648105813",
+      "sku": "sss-28"
+    },
+    {
+      "month": "february",
+      "edition": "romantic-partner",
+      "edition_number": 3,
+      "slug": "cozy-done-for-you-date-night",
+      "title": "Cozy Done-for-You Date Night",
+      "subtitle": "Romantic Partner Edition",
+      "description": "A warm at-home date night for couples: invitations, simple menu card, heartfelt conversation cards, love notes, and an easy helper-friendly setup.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-3-cozy-date-night.jpg",
+      "detail_path": "products/cozy-done-for-you-date-night/",
+      "stripe_url": "https://buy.stripe.com/3cI4gr35G00T1Uc7684wM02",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648098126",
+      "sku": "sss-29"
+    },
+    {
+      "month": "february",
+      "edition": "one-on-one",
+      "edition_number": 4,
+      "slug": "galentines-best-friend-night-in",
+      "title": "Galentine's / Best-Friend Night In",
+      "subtitle": "One-on-One & Close Friends Edition",
+      "description": "An unhurried night in with your best friend or sister: printable invites, snack pairing card, warm conversation prompts, and a keepsake page.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-4-galentines-night-in.jpg",
+      "detail_path": "products/galentines-best-friend-night-in/",
+      "stripe_url": "https://buy.stripe.com/3cIeV549K7tl6as4Y04wM03",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648107127",
+      "sku": "sss-30"
+    },
+    {
+      "month": "february",
+      "edition": "larger-group",
+      "edition_number": 5,
+      "slug": "cozy-valentines-dessert-game-night",
+      "title": "Cozy Valentine's Dessert & Game Night",
+      "subtitle": "Larger Group 6+ Edition",
+      "description": "A relaxed dessert-and-game night for 6+ adults: invitations, dessert table cards, seated group games, icebreakers, and an Invite a Helper prep sheet.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-5-larger-group.jpg",
+      "detail_path": "products/cozy-valentines-dessert-game-night/",
+      "stripe_url": "https://buy.stripe.com/28E00bgWwaFx7ew3TW4wM04",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648107010"
+    },
+    {
+      "month": "february",
+      "edition": "elderly",
+      "edition_number": 6,
+      "slug": "february-elderly-loved-ones-edition",
+      "title": "Cozy February Visits & Sweet Memories",
+      "subtitle": "Elderly Loved Ones Edition \u00b7 Large Print",
+      "description": "A large-print family visit kit for aging parents and grandparents at home or in a care room, with visit rotation tracker and gentle memory prompts.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "assets/products/feb-edition-6-elderly-loved-ones.jpg",
+      "detail_path": "products/february-elderly-loved-ones-edition/",
+      "stripe_url": "https://buy.stripe.com/14A9AL7lWcNFfL20HK4wM05",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648152540"
+    },
+    {
+      "month": "march",
+      "edition": "one-on-one",
+      "edition_number": 1,
+      "slug": "march-one-on-one-clue-trail",
+      "title": "Spring Clue-Trail & Cozy Catch-Up for Two",
+      "subtitle": "March Edition 1 \u00b7 One-on-One",
+      "description": "A gentle spring clue trail and cozy catch-up for two friends, sisters, or mom and adult daughter \u2014 indoor, porch, or yard options plus tea/snack conversation cards.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/march-ed1-one-on-one.jpg",
+      "detail_path": "products/march-one-on-one-clue-trail/",
+      "stripe_url": "https://buy.stripe.com/5kQ7sDbCc8xpdCU3TW4wM06",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648173265",
+      "pages": "16 pages \u00b7 2 colorways (Spring Meadow Sage & Cream + Warm Sunlit Terracotta & Buttercup) \u00b7 US Letter & A4 + 2 phone invites",
+      "whats_included": [
+        "Spring Meadow Sage & Cream \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "Warm Sunlit Terracotta & Buttercup \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "2 phone invite graphics (1080\u00d71920), one in each colorway",
+        "START HERE Printing & Hosting Guide (2 pages) with low-energy & seated options",
+        "Printable invitations, welcome sign, trail markers, 10 spring clue cards + blank custom clues, tea & snack pairing card (with allergy reminder), 16 conversation cards for two, and a Found Together keepsake page"
+      ],
+      "generate_detail_page": true
+    },
+    {
+      "month": "march",
+      "edition": "kids-grandkids",
+      "edition_number": 2,
+      "slug": "march-kids-grandkids-treasure-hunt",
+      "title": "Spring Clue-Trail Treasure Hunt",
+      "subtitle": "March Edition 2 \u00b7 Kids & Grandkids",
+      "description": "A playful spring treasure hunt for kids and grandkids with 12 rhyming clue cards, picture clues for little ones, indoor hunt map, and a seated story-trail option.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/march-ed2-kids-grandkids.jpg",
+      "detail_path": "products/march-kids-grandkids-treasure-hunt/",
+      "stripe_url": "https://buy.stripe.com/7sY28j5dOaFx7ewaik4wM07",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648165100",
+      "pages": "16 pages \u00b7 2 colorways \u00b7 US Letter & A4 + 2 phone invites",
+      "whats_included": [
+        "Spring Meadow Sage & Cream \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "Warm Sunlit Terracotta & Buttercup \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "2 phone invite graphics (1080\u00d71920), one in each colorway",
+        "START HERE Printing & Hosting Guide (2 pages) with indoor, yard, and seated story-trail options",
+        "12 rhyming clue cards + blank rhyme starters, picture clue cards for pre-readers, indoor hunt map, snack basket & Invite a Helper sheet (with allergy reminder), and Spring Explorer certificates"
+      ],
+      "generate_detail_page": true
+    },
+    {
+      "month": "march",
+      "edition": "romantic-partner",
+      "edition_number": 3,
+      "slug": "march-romantic-partner-date-night",
+      "title": "Spring Clue-Trail Cozy Date Night",
+      "subtitle": "March Edition 3 \u00b7 Romantic Partner",
+      "description": "A warm, grown-up clue-trail date night at home with romantic clue cards, love-note mini envelopes, spring dessert pairing card, and seated low-energy options.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/march-ed3-romantic-partner.jpg",
+      "detail_path": "products/march-romantic-partner-date-night/",
+      "stripe_url": "https://buy.stripe.com/28EdR1gWw4h9gP6bmo4wM08",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648166568",
+      "pages": "16 pages \u00b7 2 colorways \u00b7 US Letter & A4 + 2 phone invites",
+      "whats_included": [
+        "Spring Meadow Sage & Cream \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "Warm Sunlit Terracotta & Buttercup \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "2 phone invite graphics (1080\u00d71920), one in each colorway",
+        "START HERE Printing & Hosting Guide (2 pages) with indoor, patio, and seated low-energy options",
+        "10 romantic clue cards + blank custom clues, partner setup cheat sheet, cozy spring dessert & drink pairing card (with allergy reminder), couple conversation cards, love-note mini envelopes, and Found Together keepsake"
+      ],
+      "generate_detail_page": true
+    },
+    {
+      "month": "march",
+      "edition": "larger-group",
+      "edition_number": 4,
+      "slug": "march-larger-group-team-hunt",
+      "title": "Spring Clue-Trail Team Hunt & Gathering",
+      "subtitle": "March Edition 4 \u00b7 Larger Group 6+",
+      "description": "A friendly spring team clue hunt for 6\u201316 adults with 2- or 3-team options, seated clue-captain role, potluck & snack table cards, icebreakers, and team certificates.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/march-ed4-larger-group.jpg",
+      "detail_path": "products/march-larger-group-team-hunt/",
+      "stripe_url": "https://buy.stripe.com/dRm8wHcGg7tl9mE9eg4wM09",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648167214",
+      "pages": "16 pages \u00b7 2 colorways \u00b7 US Letter & A4 + 2 phone invites",
+      "whats_included": [
+        "Spring Meadow Sage & Cream \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "Warm Sunlit Terracotta & Buttercup \u2014 16-page US Letter PDF & 16-page A4 PDF",
+        "2 phone invite graphics (1080\u00d71920), one in each colorway",
+        "START HERE Printing & Hosting Guide (2 pages) with 2-team, 3-team, and seated clue-captain options",
+        "12 adult clue cards + 6 blank custom clues, team signs, score & checklist sheets, spring potluck & snack table cards (with allergy reminder), icebreakers, and winning team certificates"
+      ],
+      "generate_detail_page": true
+    },
+    {
+      "month": "march",
+      "edition": "elderly",
+      "edition_number": 5,
+      "slug": "march-elderly-loved-ones-visit-kit",
+      "title": "Spring Memory Walk & Cozy Visit Kit",
+      "subtitle": "March Edition 5 \u00b7 Elderly Loved Ones \u00b7 Large Print",
+      "description": "A gentle, large-print 18-page family visit kit for aging parents and grandparents at home or in a care room \u2014 print once, share visits via the family chat, and collect spring memories.",
+      "price": "$12.99",
+      "status": "live",
+      "image": "images/march-ed5-elderly-loved-ones.jpg",
+      "detail_path": "products/march-elderly-loved-ones-visit-kit/",
+      "stripe_url": "https://buy.stripe.com/aFacMX6hS7tlbuMgGI4wM0a",
+      "etsy_url": "https://sproutedsoulstudio.etsy.com/listing/4648174211",
+      "pages": "18 pages \u00b7 Large print \u00b7 2 colorways \u00b7 US Letter & A4 + 2 family-chat graphics",
+      "whats_included": [
+        "Spring Meadow Sage & Cream \u2014 18-page US Letter PDF & 18-page A4 PDF",
+        "Warm Sunlit Terracotta & Buttercup \u2014 18-page US Letter PDF & 18-page A4 PDF",
+        "2 family-chat phone graphics (1080\u00d71920) for WhatsApp or Messenger",
+        "START HERE Printing & Family Guide (2 pages)",
+        "Folder cover, Print Once for the Whole Family guide, Family Chat Visit Setup, Monthly Visit Rotation Tracker, joy interview pages, spring seated activities & gentle clue trail, and dated visit prompts"
+      ],
+      "generate_detail_page": true
+    }
+  ]
+}

@@ -65,7 +65,7 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="../index.html#top" aria-label="Sprouted Soul Studio home">
+      <a class="brand-link" href="../index.html" aria-label="Sprouted Soul Studio home">
         <img
           class="brand-lockup"
           src="../assets/brand/lockup.svg"
@@ -75,22 +75,25 @@
         >
       </a>
 
-      <nav class="site-nav" aria-label="Primary navigation">
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav-menu" aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="../index.html#celebrations">12 Meaningful Connections</a></li>
-          <li><a href="../index.html#pacing">Pacing</a></li>
-          <li class="nav-more">
-            <button type="button" class="nav-more-btn is-current" aria-expanded="false" aria-controls="nav-more-menu">More <span aria-hidden="true">&#9662;</span></button>
-            <ul class="nav-more-menu" id="nav-more-menu" hidden>
-              <li><a href="../aging-parents/" aria-current="page"><span class="nav-more-name">Aging Parents</span><span class="nav-more-desc">Caregiver tools &amp; visits</span></a></li>
-              <li><a href="../disability/"><span class="nav-more-name">Disability</span><span class="nav-more-desc">Paperwork organizers</span></a></li>
-              <li><a href="../index.html#wellness"><span class="nav-more-name">Women&rsquo;s Wellness</span><span class="nav-more-desc">Gentle reflection printables</span></a></li>
-            </ul>
-          </li>
-          <li><a href="../index.html#kids-parties">Parties</a></li>
-          <li><a href="../index.html#shop-direct">Shop</a></li>
-          <li><a href="../index.html#free-diary">Free Diary</a></li>
-          <li><a href="../index.html#founder-story">Story</a></li>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../12-meaningful-connections/">12 Meaningful Connections</a></li>
+          <li><a href="../twelve-gentle-months/">Twelve Gentle Months</a></li>
+          <li><a href="../aging-parents/" aria-current="page">Aging Parents</a></li>
+          <li><a href="../disability/">Disability &amp; Health</a></li>
+          <li><a href="../our-story/">Our Story</a></li>
         </ul>
         <a
           class="btn btn-primary btn-sm"
@@ -104,7 +107,7 @@
   <main id="main-content">
     <div class="container hub-page">
       <nav class="back-nav" aria-label="Back to Sprouted Soul Studio">
-        <a class="back-link" href="../index.html#pacing"><span class="back-arrow" aria-hidden="true">&larr;</span> Back to Sprouted Soul Studio</a>
+        <a class="back-link" href="../disability/"><span class="back-arrow" aria-hidden="true">&larr;</span> Back to Sprouted Soul Studio</a>
       </nav>
 
       <section class="hub-hero" aria-labelledby="hub-heading">
@@ -192,6 +195,22 @@
           </article>
 
           <article class="hub-card">
+            <img src="../images/march-ed5-elderly-loved-ones.jpg" alt="Spring Memory Walk &amp; Cozy Visit Kit cover" width="900" height="900" style="border-radius:var(--radius-md); margin-bottom:0.85rem;" loading="lazy">
+            <h3>Spring Memory Walk &amp; Cozy Visit Kit</h3>
+            <p class="hub-price">$12.99</p>
+            <p>A gentle, large-print 18-page family visit kit for aging parents and grandparents at home or in a care room — print once, share visits via the family chat, and collect spring memories.</p>
+            <ul>
+              <li>18 large-print pages in both colorways (US Letter &amp; A4)</li>
+              <li>Print Once for the Whole Family + Family Chat Visit Rotation Tracker</li>
+              <li>Seated spring activities, joy interview pages, and dated visit prompts</li>
+            </ul>
+            <div class="hub-actions">
+              <a class="btn btn-primary" href="https://sproutedsoulstudio.etsy.com/listing/4648174211" target="_blank" rel="noopener noreferrer">Shop on Etsy</a>
+              <a class="btn btn-secondary" href="../products/march-elderly-loved-ones-visit-kit/">View details</a>
+            </div>
+          </article>
+
+          <article class="hub-card">
             <span class="product-tag">Aging Parents &middot; Conversation Guide + Questionnaire</span>
             <h3>Graceful Aging &amp; Family Wishes Conversation Guide</h3>
             <p>A gentle, printable guide and questionnaire to help siblings, families, and adults planning on their own talk about aging with warmth, and learn wishes, comforts, and where important papers are kept. 26 pages, US Letter and A4.</p>
@@ -233,49 +252,46 @@
           <p>These are personal and family organizing tools. They are not medical, legal or financial advice. Confirm medications with the prescribing doctor or pharmacist. For legal questions such as powers of attorney or directives, talk with a qualified attorney. In an emergency, call your local emergency number.</p>
         </div>
         <nav class="hub-crosslinks" aria-label="Related sections">
-          <a href="../index.html#pacing">Chronic Illness &amp; Pacing</a>
-          <a href="../index.html#celebrations">12 Meaningful Connections</a>
+          <a href="../disability/">Chronic Illness &amp; Pacing</a>
+          <a href="../12-meaningful-connections/">12 Meaningful Connections</a>
           <a href="../disability/">Disability</a>
-          <a href="../index.html#shop-direct">Shop</a>
+          <a href="../twelve-gentle-months/">Shop</a>
           <a href="../index.html#free-diary">Free Diary</a>
         </nav>
       </section>
 
       <div class="hub-back-bottom">
-        <a class="back-link" href="../index.html#pacing"><span class="back-arrow" aria-hidden="true">&larr;</span> Back to Sprouted Soul Studio</a>
+        <a class="back-link" href="../disability/"><span class="back-arrow" aria-hidden="true">&larr;</span> Back to Sprouted Soul Studio</a>
       </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top">
-        <div>
+      <div class="footer-grid">
+        <div class="footer-brand">
           <img
-            class="footer-lockup"
             src="../assets/brand/lockup-on-forest.svg"
             alt="Sprouted Soul Studio"
-            width="225"
-            height="49"
+            width="210"
+            height="46"
             loading="lazy"
           >
           <p class="footer-tagline">
-            Practical pacing planners for life with chronic illness, and 12 Meaningful Connections: one done-for-you gathering each month with the people you love. Instant digital downloads.
+            Practical pacing planners for life with chronic illness, gentle tools for caregivers, and 12 Meaningful Connections: one done-for-you gathering each month with the people you love. Instant digital downloads.
           </p>
         </div>
 
         <div class="footer-col">
           <h3>Explore</h3>
           <ul class="footer-links">
-            <li><a href="../index.html#celebrations">12 Meaningful Connections</a></li>
-            <li><a href="../index.html#pacing">Chronic Illness &amp; Pacing</a></li>
-            <li><a href="../aging-parents/">Aging Parents</a></li>
-            <li><a href="../disability/">Disability</a></li>
-            <li><a href="../index.html#wellness">Women's Wellness</a></li>
-            <li><a href="../index.html#kids-parties">Kids, Parties &amp; Books</a></li>
-            <li><a href="../index.html#shop-direct">Shop All Printables</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../12-meaningful-connections/">12 Meaningful Connections</a></li>
+            <li><a href="../twelve-gentle-months/">Twelve Gentle Months</a></li>
+            <li><a href="../aging-parents/">Aging Parents &amp; Caregivers</a></li>
+            <li><a href="../disability/">Disability &amp; Health Tools</a></li>
+            <li><a href="../our-story/">Our Story</a></li>
             <li><a href="../index.html#free-diary">Free Delayed-Crash Diary</a></li>
-            <li><a href="../index.html#founder-story">Shantel's Story</a></li>
             <li>
               <a
                 href="https://www.etsy.com/shop/SproutedSoulStudio"

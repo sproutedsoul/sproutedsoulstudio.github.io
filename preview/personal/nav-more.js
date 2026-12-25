@@ -1,43 +1,48 @@
-/* WAP-9: accessible "More" disclosure for the header nav (preview staging). */
+/* Sprouted Soul Studio — Shared 6-page responsive navigation */
 (function () {
-  var btn = document.querySelector('.nav-more-btn');
-  var menu = document.getElementById('nav-more-menu');
-  if (!btn || !menu) return;
-  var wrap = btn.closest('.nav-more') || btn.parentNode;
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav-menu");
+  if (!toggle || !nav) return;
 
-  function isOpen() { return btn.getAttribute('aria-expanded') === 'true'; }
-  function open() { btn.setAttribute('aria-expanded', 'true'); menu.hidden = false; }
-  function close(returnFocus) {
-    if (!isOpen()) return;
-    btn.setAttribute('aria-expanded', 'false');
-    menu.hidden = true;
-    if (returnFocus) btn.focus();
+  function closeNav() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
   }
 
-  btn.addEventListener('click', function (e) {
-    e.stopPropagation();
-    if (isOpen()) close(false); else open();
+  function openNav() {
+    nav.classList.add("is-open");
+    toggle.setAttribute("aria-expanded", "true");
+  }
+
+  toggle.addEventListener("click", function () {
+    var expanded = toggle.getAttribute("aria-expanded") === "true";
+    if (expanded) closeNav();
+    else openNav();
   });
 
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && isOpen()) {
-      e.preventDefault();
-      close(true);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      closeNav();
+      toggle.focus();
     }
   });
 
-  document.addEventListener('click', function (e) {
-    if (isOpen() && !wrap.contains(e.target)) close(false);
+  document.addEventListener("click", function (e) {
+    if (!nav.classList.contains("is-open")) return;
+    if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+      closeNav();
+    }
   });
 
-  // Close when keyboard focus leaves the button + panel.
-  document.addEventListener('focusin', function (e) {
-    if (isOpen() && !wrap.contains(e.target)) close(false);
+  nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (window.innerWidth <= 1080) closeNav();
+    });
   });
 
-  // Close after choosing an in-page anchor (e.g. Women's Wellness).
-  menu.addEventListener('click', function (e) {
-    var a = e.target.closest('a');
-    if (a) close(false);
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 1080 && nav.classList.contains("is-open")) {
+      closeNav();
+    }
   });
 })();

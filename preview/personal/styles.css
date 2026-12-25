@@ -1629,3 +1629,349 @@ section[id] { scroll-margin-top: 6.5rem; }
 }
 .hero-founder-role { flex: 1 1 auto; }
 .hero-founder-link { margin-top: 0; margin-left: auto; }
+
+/* ==========================================================================
+   Personal preview: 12 Celebrations a Year + Stripe test-mode buttons (Dec 24, 2026)
+   ========================================================================== */
+.preview-banner {
+  background-color: #3b2f2f;
+  color: #fff;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.stripe-buy-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.stripe-etsy-alt {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.product-footer { flex-wrap: wrap; }
+
+.section-sub { margin-top: 0.4rem; }
+
+/* Rhythm steps */
+.rhythm-steps {
+  list-style: none;
+  margin: 0 0 2.5rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+}
+
+.rhythm-steps li {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  padding: 1.15rem 1.2rem;
+  background-color: var(--paper-pure);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.rhythm-num {
+  flex-shrink: 0;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background-color: var(--forest);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.rhythm-steps h3 {
+  font-size: 1.12rem;
+  margin: 0 0 0.25rem;
+}
+
+.rhythm-steps p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 0.98rem;
+}
+
+/* February feature */
+.feb-feature {
+  background: linear-gradient(180deg, #FBF1EE 0%, #F8E9E6 100%);
+  border: 1px solid #E8CFC9;
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.feb-feature-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.feb-badge {
+  flex-shrink: 0;
+  display: inline-block;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background-color: #A0314E;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.feb-feature-head h3 {
+  margin: 0 0 0.2rem;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  color: #7A2540;
+}
+
+.feb-feature-head p { margin: 0; color: var(--soft); }
+
+.edition-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.edition-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--paper-pure);
+  border: 1px solid #E8CFC9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.edition-card-available {
+  border: 2px solid #C98A9A;
+}
+
+.edition-media { display: block; background-color: var(--linen); }
+
+.edition-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.edition-art {
+  aspect-ratio: 4 / 1.35;
+  display: grid;
+  place-items: center;
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.edition-art-kids { background: linear-gradient(135deg, #FBE3E6, #F7D3C4); color: #B0415E; }
+.edition-art-romance { background: linear-gradient(135deg, #F6D6DC, #E9C3CF); color: #8E2A48; }
+.edition-art-friends { background: linear-gradient(135deg, #F3E1EA, #E4DDF0); color: #7B4B86; }
+
+.edition-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.15rem 1.25rem 1.3rem;
+}
+
+.edition-for {
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #8E2A48;
+  background-color: #FBEAEC;
+  border-radius: var(--radius-pill);
+  padding: 0.2rem 0.7rem;
+  margin-bottom: 0.6rem;
+}
+
+.edition-body h4 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+}
+
+.edition-body p { margin: 0 0 0.9rem; color: var(--soft); }
+
+.edition-buy {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.edition-status {
+  margin-top: auto !important;
+  margin-bottom: 0 !important;
+  align-self: flex-start;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--forest-deep);
+  background-color: var(--mist);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.8rem;
+}
+
+/* Year rhythm */
+.year-rhythm { margin-top: 2.5rem; }
+
+.year-rhythm h3 {
+  text-align: center;
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  margin-bottom: 1.2rem;
+}
+
+.year-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.75rem;
+}
+
+.year-month {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 0.75rem;
+  background-color: var(--paper-pure);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  min-height: 100%;
+}
+
+.year-month-abbr {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--forest);
+}
+
+.year-month-theme {
+  font-size: 0.88rem;
+  line-height: 1.35;
+  color: var(--soft);
+}
+
+.year-month.is-featured {
+  background-color: #FBEAEC;
+  border-color: #C98A9A;
+}
+
+.year-month.is-featured .year-month-abbr { color: #8E2A48; }
+
+.year-note {
+  text-align: center;
+  max-width: 68ch;
+  margin: 1.1rem auto 0;
+  color: var(--soft);
+}
+
+/* Club band */
+.club-band {
+  margin-top: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background-color: var(--mist);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.club-band h3 { margin: 0.5rem 0 0.35rem; font-size: 1.45rem; }
+.club-band p { margin: 0; max-width: 60ch; }
+.club-band .btn { flex-shrink: 0; }
+
+/* Full catalog */
+.stripe-group-title { margin: 2rem 0 0.75rem; font-size: 1.3rem; }
+
+.stripe-catalog-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.stripe-catalog-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  background-color: var(--paper-pure);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.stripe-catalog-name { font-weight: 600; }
+.stripe-catalog-price { font-weight: 700; color: var(--forest-deep); }
+.stripe-catalog-actions { display: flex; align-items: center; gap: 0.9rem; }
+.stripe-catalog-actions .btn { min-height: 44px; }
+
+@media (max-width: 980px) {
+  .year-grid { grid-template-columns: repeat(4, 1fr); }
+  .rhythm-steps { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .edition-grid { grid-template-columns: 1fr; }
+  .year-grid { grid-template-columns: repeat(3, 1fr); }
+  .club-band { flex-direction: column; align-items: flex-start; }
+  .feb-feature-head { align-items: flex-start; flex-direction: column; gap: 0.6rem; }
+}
+
+@media (max-width: 640px) {
+  .stripe-catalog-item { grid-template-columns: 1fr auto; }
+  .stripe-catalog-actions { grid-column: 1 / -1; }
+}
+
+@media (max-width: 440px) {
+  .year-grid { grid-template-columns: repeat(2, 1fr); }
+  .stripe-buy-actions { align-items: flex-start; }
+}
+
+/* February grid balance: available Grandma edition featured across the top, three coming-soon editions in a row */
+.edition-grid { grid-template-columns: repeat(3, 1fr); }
+.edition-card-available {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: stretch;
+}
+.edition-card-available .edition-media { height: 100%; }
+.edition-card-available .edition-media img { height: 100%; aspect-ratio: auto; object-fit: cover; }
+.edition-card-available .edition-body { justify-content: center; padding: 1.6rem 1.75rem; }
+.edition-card-available .edition-body h4 { font-size: 1.55rem; }
+.edition-art { aspect-ratio: 4 / 1.6; }
+
+@media (max-width: 900px) {
+  .edition-grid { grid-template-columns: 1fr; }
+  .edition-card-available { grid-template-columns: 1fr; }
+  .edition-card-available .edition-media img { aspect-ratio: 4 / 3; height: auto; }
+}

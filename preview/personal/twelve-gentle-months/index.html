@@ -23,6 +23,42 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
+  <style id="tgm-mobile-button-fit">
+    /* Keep every button inside its card on narrow screens (Design QA mobile must-fix, Dec 25, 2026) */
+    .hub-page .btn,
+    .hub-page .btn-primary,
+    .hub-page .btn-secondary {
+      max-width: 100%;
+      white-space: normal;
+      text-align: center;
+      box-sizing: border-box;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .hub-page .hub-actions,
+    .hub-page .kit-card-actions {
+      flex-wrap: wrap;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .hub-page .hub-card,
+    .hub-page .tgm-price-card,
+    .hub-page .kit-card,
+    .hub-page .kit-card-body {
+      min-width: 0;
+    }
+    @media (max-width: 560px) {
+      .hub-page .hub-actions .btn,
+      .hub-page .hub-actions .btn-primary,
+      .hub-page .hub-actions .btn-secondary {
+        width: 100%;
+        padding: 0.85rem 1rem;
+      }
+      .hub-page .kit-card-actions .btn {
+        padding: 0.6rem 0.95rem;
+      }
+    }
+  </style>
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -91,7 +127,32 @@
             <span class="eyebrow">Best Value &middot; Website Only</span>
             <p class="tgm-price-amount">$99 <span class="hub-note">/ year bundle</span></p>
             <p>All 12 monthly wellness &amp; gentle rhythm editions (January through December) in one instant digital bundle — save over 35% ($56.88 off) vs. buying individually.</p>
+            <p class="hub-note" style="margin-bottom:0.9rem;"><strong>Exclusive bonus:</strong> the 5-page 2027 Bonus Inserts Pack is included free with the $99 Complete Annual Bundle only. <a href="#bonus-inserts-2027">See the bonus inserts</a></p>
             <div class="hub-actions"><a class="btn btn-primary" href="https://buy.stripe.com/00waEPgWwbJB8iA7684wM0n" target="_blank" rel="noopener noreferrer">Get the Annual Bundle &middot; $99/year</a></div>
+            <p class="hub-note" style="margin-top:0.6rem;"><a href="../products/tgm-annual-bundle/">View Complete Annual Bundle details</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="hub-section" id="bonus-inserts-2027" aria-labelledby="tgm-bonus-heading">
+        <div class="hub-grid" style="align-items:center;">
+          <figure class="hub-card" style="padding:0; overflow:hidden; margin:0;">
+            <img src="../images/tgm-bonus-inserts-2027.jpg" alt="Twelve Gentle Months 2027 Bonus Inserts Pack preview: 27 Gentle Things for 2027, 6-Pillar Gentle Reset Grid, and Name Your Inner Critic" width="900" height="900" loading="lazy">
+          </figure>
+          <div class="hub-card featured">
+            <span class="eyebrow">Exclusive Bonus &middot; $99 Complete Annual Bundle Only</span>
+            <h2 id="tgm-bonus-heading" style="margin:0.4rem 0 0.75rem;">Exclusive 2027 Bonus Inserts Pack</h2>
+            <p>Five printable pages to begin 2027 gently. This pack is included free and <strong>exclusively with the $99 Complete Annual Bundle</strong> &mdash; it is not included with any individual monthly edition.</p>
+            <ul>
+              <li><strong>27 Gentle Things for 2027</strong> &mdash; guided prompts plus a blank fill-in page</li>
+              <li><strong>6-Pillar Gentle Reset Grid</strong> &mdash; guided prompts plus a blank fill-in page</li>
+              <li><strong>Name Your Inner Critic</strong> &mdash; a reflection worksheet with a cut-out fridge or mirror reminder card</li>
+            </ul>
+            <p class="hub-note">5 printable pages &middot; 2 colorways: Winter Sage &amp; Cream + Dusty Rose &amp; Linen &middot; US Letter &amp; A4 &middot; Guided + blank versions</p>
+            <div class="hub-actions" style="margin-top:1rem;">
+              <a class="btn btn-primary" href="../products/tgm-annual-bundle/">See the $99 Complete Annual Bundle</a>
+              <a class="btn btn-secondary" href="https://buy.stripe.com/00waEPgWwbJB8iA7684wM0n" target="_blank" rel="noopener noreferrer">Buy the Annual Bundle &mdash; $99.00</a>
+            </div>
           </div>
         </div>
       </section>
@@ -111,7 +172,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — January: Arriving gently</h3>
             <p class="kit-card-desc">Twelve Gentle Months: January — Arriving gently. Begin wherever you are today. There is nothing to prove this month. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. January can feel loud with plans. This month is simply about arriving, noticing where you are, and letting that be enough to begin. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Winter Sage &amp; Cream and Dusty Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/3cIbIT9u4cNFbuMeyA4wM0b" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/3cIbIT9u4cNFbuMeyA4wM0b" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-01-january/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -126,7 +187,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — February: A kinder inner voice</h3>
             <p class="kit-card-desc">Twelve Gentle Months: February — A kinder inner voice. You can listen to your inner voice with kindness, one gentle page at a time. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. We all have a voice inside that comments on what we do. This month is about noticing that voice, writing down what it says, and trying a kinder sentence. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Winter Sage &amp; Cream and Dusty Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/28E3cnfSs8xp7ew0HK4wM0c" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/28E3cnfSs8xp7ew0HK4wM0c" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-02-february/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -141,7 +202,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — March: Noticing feelings</h3>
             <p class="kit-card-desc">Twelve Gentle Months: March — Noticing feelings. Feelings can be noticed gently, without needing to change them. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about naming a feeling and sitting with it for a moment. There is no need to explain it or make it go away. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Spring Sage &amp; Cream and Blush Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNi14f6hScNF6asaik4wM0d" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNi14f6hScNF6asaik4wM0d" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-03-march/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -156,7 +217,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — April: Enough, and rest</h3>
             <p class="kit-card-desc">Twelve Gentle Months: April — Enough, and rest. Enough can be small. Rest can be quiet. Both belong here. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about noticing what enough looks like, especially on low-energy days, and giving rest a place on the page. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Spring Sage &amp; Cream and Blush Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNifZ949K8xp9mE6244wM0e" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/cNifZ949K8xp9mE6244wM0e" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-04-april/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -171,7 +232,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — May: What I actually want</h3>
             <p class="kit-card-desc">Twelve Gentle Months: May — What I actually want. Your wants are worth noticing, even the small and quiet ones. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about noticing what you actually want, and gently separating it from what you think you should want. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Spring Sage &amp; Cream and Blush Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq4gr9u4eVN0Q8duw4wM0f" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq4gr9u4eVN0Q8duw4wM0f" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-05-may/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -186,7 +247,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — June: Seeing myself clearly</h3>
             <p class="kit-card-desc">Twelve Gentle Months: June — Seeing myself clearly. Look at yourself with curiosity, the way you would look at a friend. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about seeing yourself clearly and kindly, noticing what is true without turning it into a verdict. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Summer Sage &amp; Cream and Soft Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/4gM14f21C9Bt6aseyA4wM0g" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/4gM14f21C9Bt6aseyA4wM0g" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-06-june/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -201,7 +262,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — July: A soft no</h3>
             <p class="kit-card-desc">Twelve Gentle Months: July — A soft no. A gentle no, or a gentle later, can be a kind answer. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about noticing where you say yes from habit, and practicing a soft no or a later, in your own words. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Summer Sage &amp; Cream and Soft Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/aFa3cngWwcNF7ew6244wM0h" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/aFa3cngWwcNF7ew6244wM0h" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-07-july/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -216,7 +277,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — August: Coming home to myself</h3>
             <p class="kit-card-desc">Twelve Gentle Months: August — Coming home to myself. A few quiet minutes that are yours can be a way of coming home. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about spending a little attention on yourself, noticing what helps you feel like yourself, and making room for small quiet rituals. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Summer Sage &amp; Cream and Soft Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/5kQ4gr5dO4h9cyQaik4wM0i" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/5kQ4gr5dO4h9cyQaik4wM0i" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-08-august/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -231,7 +292,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — September: Sitting beside worry</h3>
             <p class="kit-card-desc">Twelve Gentle Months: September — Sitting beside worry. A worry can be written down and set on the page, without solving it all today. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about naming worries and placing them on the page, noticing what you can do today and what can wait. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Autumn Sage &amp; Cream and Warm Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq3cnbCc7tl8iA1LO4wM0j" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq3cnbCc7tl8iA1LO4wM0j" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-09-september/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -246,7 +307,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — October: Money and enough</h3>
             <p class="kit-card-desc">Twelve Gentle Months: October — Money and enough. Noticing how money feels is allowed. These pages are notes, not advice. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about noticing feelings around money and spending, and writing them down as personal notes. There is no budget to keep here. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Autumn Sage &amp; Cream and Warm Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/7sY14f35GfZRdCU4Y04wM0k" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/7sY14f35GfZRdCU4Y04wM0k" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-10-october/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -261,7 +322,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — November: Letting myself be known</h3>
             <p class="kit-card-desc">Twelve Gentle Months: November — Letting myself be known. Being known can be small: one true sentence, shared only if you want. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about noticing what you might share with one trusted person, only if you want to. Nothing here is required. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Autumn Sage &amp; Cream and Warm Terracotta &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/9B63cn49KdRJdCU0HK4wM0l" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/9B63cn49KdRJdCU0HK4wM0l" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-11-november/">Details</a></div>
           </div>
         </article>
         <article class="kit-card">
@@ -276,7 +337,7 @@
             <h3 class="kit-card-title">Twelve Gentle Months — December: Looking back, carrying forward</h3>
             <p class="kit-card-desc">Twelve Gentle Months: December — Looking back, carrying forward. Look back over the year with warmth, and choose gently what to keep. This 16-page printable reflection kit is made for women living full or low-energy lives who want a quiet monthly reflection without hustle culture. This month is about looking back over the year with kindness, noticing what you want to carry forward and what you can set down. Inside: a cover, a how-to-use-gently page with 2-minute and slow-morning options, a monthly theme reflection, four weekly gentle check-ins, a 2-minute reset page, a skip-without-guilt permission page, guided reflection prompts, a rhythm notice page, an end-of-month keepsake, and four lined and open reflection pages. Use the 2-minute page, or stay a little longer. Skip any day. Nothing to catch up on. Both colorways are included (Winter Sage &amp; Cream and Dusty Rose &amp; Linen), each in US Letter and A4, plus a 2-page START HERE gentle printing guide. Print at home or write on a tablet. For personal use. These pages are a personal reflection and organizing tool, not medical advice or therapy advice, and they do not diagnose or replace care from a qualified professional. Talk with your clinician about your care.</p>
             <p class="kit-card-price">$12.99</p>
-            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq6oz5dOcNF8iAcqs4wM0m" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a></div>
+            <div class="kit-card-actions"><a class="btn btn-primary btn-sm" href="https://buy.stripe.com/eVq6oz5dOcNF8iAcqs4wM0m" target="_blank" rel="noopener noreferrer">Buy direct &middot; $12.99</a> <a class="btn btn-secondary btn-sm" href="../products/tgm-12-december/">Details</a></div>
           </div>
         </article>
         </div>

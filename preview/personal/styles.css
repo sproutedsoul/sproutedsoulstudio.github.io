@@ -1077,6 +1077,8 @@ p:last-child {
 
   .hero-actions .btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
   }
 
   .collage-grid {

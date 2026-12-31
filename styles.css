@@ -3266,7 +3266,8 @@ section[id] {
   align-items: center;
   gap: 0.42rem;
   padding: 0.45rem 0.95rem;
-  min-height: 36px;
+  min-height: 44px;
+  justify-content: center;
   border-radius: 999px;
   background: #C8102E;
   color: #FFFFFF;

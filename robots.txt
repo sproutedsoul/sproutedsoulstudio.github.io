@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /preview/
+Disallow: /ugc/
 
 Sitemap: https://sproutedsoulstudio.com/sitemap.xml

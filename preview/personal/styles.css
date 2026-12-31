@@ -3250,3 +3250,21 @@ section[id] {
     box-sizing: border-box;
   }
 }
+
+
+/* Fine-print digital download note below Buy Direct / Stripe buttons */
+.buy-digital-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--ink-muted, #4F5D52);
+}
+.buy-digital-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.buy-digital-note a:hover,
+.buy-digital-note a:focus-visible {
+  color: var(--forest-deep, #243A28);
+}
